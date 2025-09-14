@@ -1,0 +1,120 @@
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db3
+*.s3db
+*.sl3
+*.mdb
+*.accdb
+
+# Database dumps and backups
+*.sql.gz
+*.sql.zip
+*.bak
+*.backup
+*.dmp
+*.dump
+
+# Connection files and credentials
+config.ini
+.env
+.env.local
+.env.production
+.env.staging
+connection.properties
+database.yml
+secrets.yml
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# SQL Server specific
+*.ldf
+*.mdf
+*.ndf
+
+# MySQL specific
+*.frm
+*.ibd
+*.MYD
+*.MYI
+
+# PostgreSQL specific
+*.pid
+postmaster.pid
+
+# Oracle specific
+*.dbf
+*.ctl
+*.log
+
+# Temporary and cache files
+*.tmp
+*.temp
+*.cache
+*.log
+logs/
+tmp/
+temp/
+
+# Query result files
+*.csv
+*.xlsx
+*.xls
+results/
+output/
+exports/
+
+# Migration and schema files (uncomment if needed)
+# migrations/
+# schema/
+
+# Documentation generated files
+*.pdf
+docs/build/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node modules (if using Node.js tools)
+node_modules/
+npm-debug.log*
+
+# Python (if using Python scripts)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+
+# R (if using R for analysis)
+.RData
+.Rhistory
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
+
+# Build artifacts
+build/
+dist/
+target/
