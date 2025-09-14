@@ -118,3 +118,5 @@ env/
 build/
 dist/
 target/
+
+*local.session.sql
